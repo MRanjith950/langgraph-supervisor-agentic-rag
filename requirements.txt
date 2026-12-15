@@ -3,4 +3,16 @@ langchain
 langchain-community
 langchain-core
 langchain-openai
-sentence-transformers
+langchain-text-splitters
+
+
+langchain-huggingface 
+sentence-transformers 
+transformers 
+torch
+
+qdrant-client 
+langchain-qdrant
+
+pymupdf  
+python-dotenv

@@ -7,7 +7,22 @@ authors = [
     { name = "MRanjith950", email = "ranjithyadav088@gmail.com" }
 ]
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "langchain>=1.7.0",
+    "langchain-community>=0.4.2",
+    "langchain-core>=1.9.5",
+    "langchain-huggingface>=1.3.0",
+    "langchain-openai>=1.8.10",
+    "langchain-qdrant>=1.2.0",
+    "langchain-text-splitters>=1.2.0",
+    "langgraph>=1.3.3",
+    "pymupdf>=2.2",
+    "python-dotenv>=1.2.4",
+    "qdrant-client>=1.15.1",
+    "sentence-transformers>=6.3.0",
+    "torch>=2.15.0",
+    "transformers>=5.27.1",
+]
 
 [project.scripts]
 langgraph-supervisor-agentic-rag = "langgraph_supervisor_agentic_rag:main"
