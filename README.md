@@ -31,6 +31,13 @@ This project addresses this limitation by introducing a supervisor-based agentic
 
 ![Agentic RAG Architecture](architecture/architecture.png)
 
+
+## Knowledge Base
+
+This project uses the Consumer Credit Card Market Report 2025, published by the Consumer Financial Protection Bureau (CFPB), as its primary knowledge source.
+
+The report was published on December 30, 2025, and provides a comprehensive analysis of the United States consumer credit card market through the end of 2024.
+
 ## How It Works
 
 ### Step 1: User Query
