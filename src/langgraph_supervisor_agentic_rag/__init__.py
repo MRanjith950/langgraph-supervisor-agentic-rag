@@ -1,2 +1,5 @@
-def main() -> None:
-    print("Hello from langgraph-supervisor-agentic-rag!")
+"""Supervisor-based agentic RAG application."""
+
+from .main import main
+
+__all__ = ["main"]
