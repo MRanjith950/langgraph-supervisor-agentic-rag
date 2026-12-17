@@ -2,7 +2,7 @@ from qdrant_client import QdrantClient
 from langchain_qdrant import QdrantVectorStore
 from langchain_core.documents import Document
 
-from .config import (
+from ..config import (
     QDRANT_API_KEY,
     QDRANT_CLUSTER_ENDPOINT,
     QDRANT_COLLECTION_NAME
@@ -11,7 +11,7 @@ from .config import (
 from .embeddings import get_embeddings
 
 # QdrantClient is a Python client that allows our application to communicate with the Qdrant server
-def get_client()-> QdrantClient():
+def get_client()-> QdrantClient:
     
     client = QdrantClient(
         url = QDRANT_CLUSTER_ENDPOINT,

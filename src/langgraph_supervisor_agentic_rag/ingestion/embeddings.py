@@ -18,7 +18,7 @@ Used by:
 
 from langchain_huggingface import HuggingFaceEmbeddings
 
-from .config import (
+from ..config import (
     EMBEDDING_MODEL,
     EMBEDDING_DIMENSION
 )
@@ -43,7 +43,7 @@ def get_embeddings() -> HuggingFaceEmbeddings:
 # Independently test embedding generation
 if __name__ == "__main__":
 
-    from .config import PDF_PATH
+    from ..config import PDF_PATH
     from .document_loader import load_documents
     from .text_splitter import split_documents
 

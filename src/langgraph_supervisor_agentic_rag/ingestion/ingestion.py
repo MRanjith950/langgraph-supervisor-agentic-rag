@@ -22,7 +22,7 @@ Execution:
 """
 
 
-from .config import PDF_PATH, QDRANT_COLLECTION_NAME
+from ..config import PDF_PATH, QDRANT_COLLECTION_NAME
 from .document_loader import load_documents
 from .text_splitter import split_documents
 from .vector_store import store_documents, get_client

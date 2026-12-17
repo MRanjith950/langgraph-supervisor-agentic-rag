@@ -18,7 +18,7 @@ Used by:
 """
 from langchain_text_splitters import RecursiveCharacterTextSplitter
 from langchain_core.documents import Document
-from .config import CHUNK_SIZE, CHUNK_OVERLAP
+from ..config import CHUNK_SIZE, CHUNK_OVERLAP
 
 
 def split_documents(
@@ -61,7 +61,7 @@ def split_documents(
 if __name__ == "__main__":
 
     from .document_loader import load_documents
-    from .config import PDF_PATH
+    from ..config import PDF_PATH
 
     # Step 1: Load and parse the PDF
     documents = load_documents(PDF_PATH)
